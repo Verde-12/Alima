@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Receitas — Receitas Caseiras</title>
+    <link rel="stylesheet" href="css/styles.css">
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍳</text></svg>">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="brand">
+                    <div class="logo">R</div>
+                    <div>
+                        <div>Receitas</div>
+                        <div class="subtitle">Sabor caseiro</div>
+                    </div>
+                </div>
+                <div class="nav-links">
+                    <a href="index.html">Home</a>
+                    <a href="receitas.html" class="active">Receitas</a>
+                    <a href="categorias.html">Categorias</a>
+                    <a href="sobre.html">Sobre</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="breadcrumbs">Home &gt; Receitas</div>
+        
+        <h2>Todas as Receitas</h2>
+        
+        <div class="filters">
+            <select>
+                <option>Todas as Categorias</option>
+                <option>Sobremesas</option>
+                <option>Pratos Principais</option>
+                <option>Entradas</option>
+                <option>Vegetariano</option>
+            </select>
+            
+            <select>
+                <option>Ordenar por: Mais Recentes</option>
+                <option>Ordenar por: Mais Antigas</option>
+                <option>Ordenar por: A-Z</option>
+                <option>Ordenar por: Dificuldade</option>
+            </select>
+            
+            <div class="search">
+                <input placeholder="Procurar receitas..." />
+                <button>Procurar</button>
+            </div>
+        </div>
+        
+        <div class="grid">
+            <article class="card">
+                <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Bolo de Chocolate com cobertura" />
+                <div class="card-content">
+                    <div class="card-meta">
+                        <span class="category-tag tag-sobremesa">Sobremesa</span>
+                        <span class="time-indicator"><i class="far fa-clock"></i> 45 min</span>
+                    </div>
+                    <h3>Bolo de Chocolate</h3>
+                    <p>Uma receita simples e deliciosa de bolo de chocolate para qualquer ocasião.</p>
+                    <a href="receita-bolo-chocolate.html" class="read-more">Ver receita →</a>
+                </div>
+            </article>
+            
+            <article class="card">
+                <img src="https://images.unsplash.com/photo-1604503468506-a8da13d82791?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Frango assado com ervas" />
+                <div class="card-content">
+                    <div class="card-meta">
+                        <span class="category-tag tag-principal">Prato Principal</span>
+                        <span class="time-indicator"><i class="far fa-clock"></i> 1h 15min</span>
+                    </div>
+                    <h3>Frango Assado</h3>
+                    <p>Frango assado com ervas aromáticas, perfeito para um jantar especial.</p>
+                    <a href="receita-frango-assado.html" class="read-more">Ver receita →</a>
+                </div>
+            </article>
+            
+            <article class="card">
+                <img src="https://images.unsplash.com/photo-1516100882582-96c3a05fe590?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Salada fresca com vegetais coloridos" />
+                <div class="card-content">
+                    <div class="card-meta">
+                        <span class="category-tag tag-entrada">Entrada</span>
+                        <span class="time-indicator"><i class="far fa-clock"></i> 20 min</span>
+                    </div>
+                    <h3>Salada Mediterrânea</h3>
+                    <p>Uma salada refrescante e saudável com ingredientes frescos e saborosos.</p>
+                    <a href="receita-salada-mediterranea.html" class="read-more">Ver receita →</a>
+                </div>
+            </article>
+            
+            <article class="card">
+                <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Panquecas com frutas" />
+                <div class="card-content">
+                    <div class="card-meta">
+                        <span class="category-tag tag-pequeno-almoco">Pequeno-almoço</span>
+                        <span class="time-indicator"><i class="far fa-clock"></i> 25 min</span>
+                    </div>
+                    <h3>Panquecas de Aveia</h3>
+                    <p>Panquecas saudáveis e nutritivas, perfeitas para um pequeno-almoço energético.</p>
+                    <a href="#" class="read-more">Ver receita →</a>
+                </div>
+            </article>
+            
+            <article class="card">
+                <img src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Sopa de legumes" />
+                <div class="card-content">
+                    <div class="card-meta">
+                        <span class="category-tag tag-sopa">Sopa</span>
+                        <span class="time-indicator"><i class="far fa-clock"></i> 40 min</span>
+                    </div>
+                    <h3>Sopa de Legumes</h3>
+                    <p>Uma sopa reconfortante e cheia de nutrientes para os dias mais frios.</p>
+                    <a href="#" class="read-more">Ver receita →</a>
+                </div>
+            </article>
+            
+            <article class="card">
+                <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Panquecas com frutas" />
+                <div class="card-content">
+                    <div class="card-meta">
+                        <span class="category-tag tag-sobremesa">Sobremesa</span>
+                        <span class="time-indicator"><i class="far fa-clock"></i> 50 min</span>
+                    </div>
+                    <h3>Bolo de Cenoura</h3>
+                    <p>Clássico bolo de cenoura com cobertura de chocolate, simplesmente irresistível.</p>
+                    <a href="#" class="read-more">Ver receita →</a>
+                </div>
+            </article>
+        </div>
+        
+        <div class="load-more-container">
+            <button class="load-more-btn">
+                Carregar Mais Receitas
+            </button>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">© 2025 Receitas • Feito com amor</div>
+    </footer>
+    
+    <script src="js/script.js"></script>
+</body>
+</html>
